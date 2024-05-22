@@ -4,3 +4,4 @@ Welcome to the test wiki!
 - [SPARQL Server Setup](https://github.com/dozed/test/wiki/SPARQL-Server-Setup)
 
 
+Hello World 🌏
